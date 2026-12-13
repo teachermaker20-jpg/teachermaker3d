@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeacherMaker · Impresión 3D a medida</title>
+<meta name="claude:search" content="Sitio web de un emprendimiento de impresión 3D a medida. Presenta quién está detrás, qué hace (didácticos, personalizados con nombre, regalos y figuras articuladas), una galería de trabajos y los pasos para pedir por WhatsApp. Estilo pizarra verde con marco de madera y una manzana roja como logo. Es una landing page o vidriera de una sola página.">
+<meta name="theme-color" content="#1F3B33">
+<meta name="description" content="Diseño e impresión 3D a medida: didácticos, sellos con tu logo, regalos con nombre y figuras articuladas. La Matanza, alrededores y CABA.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pizarra:#1F3B33;--pizarra2:#2C4B42;--tiza:#F6F1E7;--tiza2:#E4DCCB;--manzana:#D7362C;--lapiz:#F2B33D;--texto2:#3B524A;--claro2:#D9E3DE;--madera:#7A5232}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--pizarra);background:var(--tiza);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.kicker{font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:var(--manzana)}
+h2{font-size:clamp(2rem,4.5vw,3rem);margin-top:8px}
+section{padding:72px 0}
+
+/* barra */
+.top{position:sticky;top:0;z-index:10;background:rgba(31,59,51,.96);color:var(--tiza)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fredoka;font-weight:700;font-size:1.4rem}
+.brand img{width:36px;height:36px}
+.brand span{color:var(--lapiz)}
+.top nav{display:flex;gap:20px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-weight:700;color:var(--claro2);padding:10px 0}
+.top nav a:hover{color:var(--lapiz)}
+
+/* portada */
+.hero{background:var(--madera);padding:14px}
+.board{background:radial-gradient(ellipse at 50% 35%,#25463c 0%,#1F3B33 55%,#162c26 100%);color:var(--tiza);padding:64px 22px 72px;text-align:center}
+.board img.apple{width:min(260px,55vw);margin:0 auto}
+.board h1{font-size:clamp(2.6rem,8vw,4.8rem);margin-top:10px}
+.board h1 span{color:var(--lapiz)}
+.board .tag{font-weight:800;letter-spacing:.22em;color:var(--claro2);margin-top:8px}
+.board .lema{font-family:Fredoka;font-weight:600;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--lapiz);margin-top:28px}
+.board .zona{color:var(--claro2);margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 28px;border-radius:999px;background:var(--manzana);color:#fff;font-weight:800;text-decoration:none;font-size:1.05rem}
+.btn:hover{background:#b92b22}
+.btn.sec{background:transparent;border:2px solid var(--claro2);color:var(--tiza)}
+.btn.sec:hover{border-color:var(--lapiz);color:var(--lapiz)}
+.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+
+/* quien */
+.quien{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px;align-items:center}
+.quien p{font-size:1.12rem;margin:16px 0 0}
+.quien .fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.quien .fotos img{border-radius:16px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.porque{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.porque div{background:#fff;border-radius:16px;padding:22px;border-top:6px solid var(--manzana)}
+.porque h3{font-size:1.3rem}
+.porque p{margin:8px 0 0;color:var(--texto2)}
+
+/* que hago */
+.oscuro{background:var(--pizarra);color:var(--tiza)}
+.oscuro .kicker{color:var(--lapiz)}
+.oscuro .sub{color:var(--claro2);font-size:1.1rem;margin-top:10px}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.cat{background:rgba(246,241,231,.06);border:2px solid rgba(246,241,231,.2);border-radius:20px;padding:12px 12px 18px}
+.cat img{border-radius:14px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.cat h3{color:var(--lapiz);font-size:1.4rem;margin:14px 4px 4px}
+.cat p{margin:0 4px;color:var(--claro2);font-size:.98rem}
+
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.gal figure{margin:0;background:#fff;border-radius:16px;padding:8px}
+.gal img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.gal figcaption{text-align:center;font-size:.92rem;color:var(--texto2);padding:8px 4px 2px}
+.nota{margin-top:24px;color:var(--texto2)}
+
+/* pedir */
+.pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px;counter-reset:p}
+.paso{background:#fff;border-radius:18px;padding:24px}
+.num{width:56px;height:56px;border-radius:28px;background:var(--pizarra);color:var(--lapiz);display:flex;align-items:center;justify-content:center;font-family:Fredoka;font-weight:700;font-size:1.6rem}
+.paso h3{font-size:1.3rem;margin-top:16px}
+.paso p{margin:8px 0 0;color:var(--texto2)}
+.contacto{margin-top:44px;background:var(--pizarra);color:var(--tiza);border-radius:24px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contacto h3{font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--lapiz)}
+.contacto p{margin:8px 0 0;color:var(--claro2)}
+
+footer{background:var(--madera);color:var(--tiza);text-align:center;padding:22px;font-size:.92rem}
+footer a{color:var(--lapiz)}
+
+/* boton flotante */
+.wa{position:fixed;right:18px;bottom:18px;z-index:20;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+
+@media (max-width:900px){
+ .quien{grid-template-columns:minmax(0,1fr)}
+ .cats,.pasos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .porque{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+ body{font-size:16px}
+ section{padding:52px 0}
+ .top nav{display:none}
+ .cats,.pasos{grid-template-columns:minmax(0,1fr)}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .contacto{padding:26px}
+ .wa span{display:none}
+ .wa{width:60px;height:60px;padding:0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#inicio"><img src="img/manzana.svg" alt="">Teacher<span>Maker</span></a>
+  <nav aria-label="Secciones">
+   <a href="#quien">Quién soy</a>
+   <a href="#que-hago">Qué hago</a>
+   <a href="#trabajos">Trabajos</a>
+   <a href="#pedir">Cómo pedir</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<div class="hero" id="inicio">
+ <div class="board">
+  <img class="apple" src="img/manzana.svg" alt="Manzana roja con líneas de capa, el logo de TeacherMaker">
+  <h1>Teacher<span>Maker</span></h1>
+  <div class="tag">IMPRESIÓN 3D</div>
+  <p class="lema">Diseño e impresión 3D a medida</p>
+  <p class="zona">Didácticos · Personalizados · Regalos — La Matanza, alrededores y CABA</p>
+  <div class="ctas">
+   <a class="btn" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedí tu presupuesto por WhatsApp</a>
+   <a class="btn sec" href="#trabajos">Ver trabajos</a>
+  </div>
+ </div>
+</div>
+
+<section id="quien">
+ <div class="wrap">
+  <div class="quien">
+   <div class="fotos">
+    <img src="img/070-tabla-multiplicar.jpg" alt="Tabla de multiplicar giratoria impresa en 3D">
+    <img src="img/047-lapices-con-nombre.jpg" alt="Lápices con nombres impresos en 3D">
+    <img src="img/164-llaveros-corgi.jpg" alt="Llaveros de perritos corgi">
+    <img src="img/571-pulpo-articulado.jpg" alt="Pulpo articulado rojo">
+   </div>
+   <div>
+    <div class="kicker">Quién soy</div>
+    <h2>Hola, soy Nahuel 🍎</h2>
+    <p>Soy profe y hace 3 años que diseño e imprimo en 3D. Lo que empezó como un pasatiempo hoy es mi trabajo: hago lo que me gusta y lo comparto con vos.</p>
+    <p>En TeacherMaker cada pieza la diseño y la imprimo yo, capa por capa, pensando en que sirva, que enseñe o que saque una sonrisa. Por eso el nombre: un poco de profe (Teacher) y un poco de hacedor (Maker).</p>
+   </div>
+  </div>
+  <div class="porque">
+   <div><h3>A medida</h3><p>Tu nombre, tu logo, tu color. Cada pieza se adapta a lo que necesitás.</p></div>
+   <div><h3>Con mirada de profe</h3><p>Los didácticos están pensados para que aprender sea un juego, en el aula y en casa.</p></div>
+   <div><h3>Trato directo</h3><p>Hablás conmigo de principio a fin: idea, diseño, impresión y entrega.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="oscuro" id="que-hago">
+ <div class="wrap">
+  <div class="kicker">Qué hago</div>
+  <h2>Hecho a medida</h2>
+  <p class="sub">¿Tenés una idea? La diseño y la imprimo.</p>
+  <div class="cats">
+   <article class="cat"><img src="img/187-ahorcado.jpg" alt="Juego del ahorcado impreso en 3D"><h3>Didácticos</h3><p>Material para aprender jugando: tabla de multiplicar giratoria, juego del ahorcado y más. Para docentes, escuelas y familias.</p></article>
+   <article class="cat"><img src="img/721-cruces-con-nombre.jpg" alt="Cruces con nombres personalizados"><h3>Con tu nombre</h3><p>Lápices, llaveros y cruces personalizados. Sellos con el logo de tu emprendimiento, para galletitas, arcilla o packaging.</p></article>
+   <article class="cat"><img src="img/173-llavero-papa.jpg" alt="Llavero Te queremos papá"><h3>Regalos</h3><p>Llaveros y detalles para cada ocasión: Día del Padre, cumpleaños, souvenirs y comuniones.</p></article>
+   <article class="cat"><img src="img/596-trex-articulado.jpg" alt="Tiranosaurio rosa articulado"><h3>Articulados</h3><p>Figuras que se mueven, impresas en una sola pieza. Siempre sorprenden.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="trabajos">
+ <div class="wrap">
+  <div class="kicker">Trabajos</div>
+  <h2>Algunas piezas</h2>
+  <div class="gal">
+   <figure><img src="img/072-tabla-multiplicar-2.jpg" alt="" loading="lazy"><figcaption>Tabla de multiplicar giratoria</figcaption></figure>
+   <figure><img src="img/189-ahorcado-2.jpg" alt="" loading="lazy"><figcaption>Juego del ahorcado</figcaption></figure>
+   <figure><img src="img/238-virgen-de-lujan.jpg" alt="" loading="lazy"><figcaption>Virgen de Luján</figcaption></figure>
+   <figure><img src="img/692-llaveros-cruz.jpg" alt="" loading="lazy"><figcaption>Llaveros cruz</figcaption></figure>
+   <figure><img src="img/145-ositos.jpg" alt="" loading="lazy"><figcaption>Ositos llavero</figcaption></figure>
+   <figure><img src="img/301-conejitos.jpg" alt="" loading="lazy"><figcaption>Conejitos</figcaption></figure>
+   <figure><img src="img/558-llavero-salchicha.jpg" alt="" loading="lazy"><figcaption>Llavero salchicha</figcaption></figure>
+   <figure><img src="img/523-llavero-pulpo.jpg" alt="" loading="lazy"><figcaption>Llavero pulpo</figcaption></figure>
+   <figure><img src="img/154-llavero-carpincho.jpg" alt="" loading="lazy"><figcaption>Llavero carpincho</figcaption></figure>
+   <figure><img src="img/160-perritos.jpg" alt="" loading="lazy"><figcaption>Perritos</figcaption></figure>
+   <figure><img src="img/059-ajedrez.jpg" alt="" loading="lazy"><figcaption>Ajedrez</figcaption></figure>
+   <figure><img src="img/209-organizador-joyas.jpg" alt="" loading="lazy"><figcaption>Organizador de joyas</figcaption></figure>
+   <figure><img src="img/511-tiburon-articulado.jpg" alt="" loading="lazy"><figcaption>Tiburón articulado</figcaption></figure>
+   <figure><img src="img/147-carpincho.jpg" alt="" loading="lazy"><figcaption>Carpincho</figcaption></figure>
+   <figure><img src="img/571-pulpo-articulado.jpg" alt="" loading="lazy"><figcaption>Pulpo articulado</figcaption></figure>
+   <figure><img src="img/164-llaveros-corgi.jpg" alt="" loading="lazy"><figcaption>Llaveros corgi</figcaption></figure>
+  </div>
+  <p class="nota">Todo se puede hacer en otros colores, tamaños y con tu nombre. Los precios dependen del tamaño y la cantidad: consultá sin compromiso.</p>
+ </div>
+</section>
+
+<section id="pedir" style="background:#EFE8DA">
+ <div class="wrap">
+  <div class="kicker">Cómo pedir</div>
+  <h2>Fácil, en 4 pasos</h2>
+  <div class="pasos">
+   <div class="paso"><div class="num">1</div><h3>Elegí</h3><p>Un producto o contame tu idea. Si tenés una foto o un logo, mandalo.</p></div>
+   <div class="paso"><div class="num">2</div><h3>Escribime</h3><p>Por WhatsApp, con el tamaño, el color y la cantidad.</p></div>
+   <div class="paso"><div class="num">3</div><h3>Te paso precio y plazo</h3><p>Y, si te gusta, lo diseño y lo imprimo.</p></div>
+   <div class="paso"><div class="num">4</div><h3>Retirás o te lo llevo</h3><p>En La Matanza, alrededores y CABA.</p></div>
+  </div>
+  <div class="contacto">
+   <div><h3>¿Arrancamos?</h3><p>Escribime y te paso presupuesto. También me encontrás en Instagram como <a href="https://www.instagram.com/teachermaker3d/" target="_blank" rel="noopener">@teachermaker3d</a>.</p></div>
+   <a class="btn" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>TeacherMaker · Impresión 3D · La Matanza, alrededores y CABA · <a href="https://www.instagram.com/teachermaker3d/" target="_blank" rel="noopener">@teachermaker3d</a></footer>
+
+<a class="btn wa" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp">
+ <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+ <span>WhatsApp</span>
+</a>
+</body>
+</html>
