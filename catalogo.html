@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo · TeacherMaker</title>
+<meta name="claude:search" content="Sitio web de un emprendimiento de impresión 3D a medida. Presenta quién está detrás, qué hace (didácticos, personalizados con nombre, regalos y figuras articuladas), una galería de trabajos y los pasos para pedir por WhatsApp. Estilo pizarra verde con marco de madera y una manzana roja como logo. Es una landing page o vidriera de una sola página.">
+<meta name="theme-color" content="#1F3B33">
+<meta name="description" content="Diseño e impresión 3D a medida: didácticos, sellos con tu logo, regalos con nombre y figuras articuladas. La Matanza, alrededores y CABA.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pizarra:#1F3B33;--pizarra2:#2C4B42;--tiza:#F6F1E7;--tiza2:#E4DCCB;--manzana:#D7362C;--lapiz:#F2B33D;--texto2:#3B524A;--claro2:#D9E3DE;--madera:#7A5232}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--pizarra);background:var(--tiza);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.kicker{font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:var(--manzana)}
+h2{font-size:clamp(2rem,4.5vw,3rem);margin-top:8px}
+section{padding:72px 0}
+
+/* barra */
+.top{position:sticky;top:0;z-index:10;background:rgba(31,59,51,.96);color:var(--tiza)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fredoka;font-weight:700;font-size:1.4rem}
+.brand img{width:36px;height:36px}
+.brand span{color:var(--lapiz)}
+.top nav{display:flex;gap:20px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-weight:700;color:var(--claro2);padding:10px 0}
+.top nav a:hover{color:var(--lapiz)}
+
+/* portada */
+.hero{background:var(--madera);padding:14px}
+.board{background:radial-gradient(ellipse at 50% 35%,#25463c 0%,#1F3B33 55%,#162c26 100%);color:var(--tiza);padding:64px 22px 72px;text-align:center}
+.board img.apple{width:min(260px,55vw);margin:0 auto}
+.board h1{font-size:clamp(2.6rem,8vw,4.8rem);margin-top:10px}
+.board h1 span{color:var(--lapiz)}
+.board .tag{font-weight:800;letter-spacing:.22em;color:var(--claro2);margin-top:8px}
+.board .lema{font-family:Fredoka;font-weight:600;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--lapiz);margin-top:28px}
+.board .zona{color:var(--claro2);margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 28px;border-radius:999px;background:var(--manzana);color:#fff;font-weight:800;text-decoration:none;font-size:1.05rem}
+.btn:hover{background:#b92b22}
+.btn.sec{background:transparent;border:2px solid var(--claro2);color:var(--tiza)}
+.btn.sec:hover{border-color:var(--lapiz);color:var(--lapiz)}
+.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+
+/* quien */
+.quien{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px;align-items:center}
+.quien p{font-size:1.12rem;margin:16px 0 0}
+.quien .fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.quien .fotos img{border-radius:16px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.porque{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.porque div{background:#fff;border-radius:16px;padding:22px;border-top:6px solid var(--manzana)}
+.porque h3{font-size:1.3rem}
+.porque p{margin:8px 0 0;color:var(--texto2)}
+
+/* que hago */
+.oscuro{background:var(--pizarra);color:var(--tiza)}
+.oscuro .kicker{color:var(--lapiz)}
+.oscuro .sub{color:var(--claro2);font-size:1.1rem;margin-top:10px}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.cat{background:rgba(246,241,231,.06);border:2px solid rgba(246,241,231,.2);border-radius:20px;padding:12px 12px 18px}
+.cat img{border-radius:14px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.cat h3{color:var(--lapiz);font-size:1.4rem;margin:14px 4px 4px}
+.cat p{margin:0 4px;color:var(--claro2);font-size:.98rem}
+
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.gal figure{margin:0;background:#fff;border-radius:16px;padding:8px}
+.gal img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.gal figcaption{text-align:center;font-size:.92rem;color:var(--texto2);padding:8px 4px 2px}
+.nota{margin-top:24px;color:var(--texto2)}
+
+/* pedir */
+.pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px;counter-reset:p}
+.paso{background:#fff;border-radius:18px;padding:24px}
+.num{width:56px;height:56px;border-radius:28px;background:var(--pizarra);color:var(--lapiz);display:flex;align-items:center;justify-content:center;font-family:Fredoka;font-weight:700;font-size:1.6rem}
+.paso h3{font-size:1.3rem;margin-top:16px}
+.paso p{margin:8px 0 0;color:var(--texto2)}
+.contacto{margin-top:44px;background:var(--pizarra);color:var(--tiza);border-radius:24px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contacto h3{font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--lapiz)}
+.contacto p{margin:8px 0 0;color:var(--claro2)}
+
+footer{background:var(--madera);color:var(--tiza);text-align:center;padding:22px;font-size:.92rem}
+footer a{color:var(--lapiz)}
+
+
+/* catalogo con anticipacion */
+.catit{font-size:1.6rem;color:var(--lapiz);margin:44px 0 16px;scroll-margin-top:80px}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.prod{transition:border-color .15s,box-shadow .15s;background:rgba(246,241,231,.06);border:2px solid rgba(246,241,231,.2);border-radius:20px;padding:12px 12px 18px;scroll-margin-top:80px;display:flex;flex-direction:column}
+.prod:hover,.prod:target{border-color:var(--lapiz);box-shadow:0 0 0 4px rgba(242,179,61,.35)}
+.prod img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.prod h4{font-family:Fredoka;font-size:1.3rem;margin:14px 4px 4px;color:var(--tiza)}
+.prod .cred{margin:0 4px 14px;color:var(--claro2);font-size:.85rem;flex:1}
+.btn.chico{min-height:44px;padding:10px 18px;font-size:.95rem;align-self:flex-start;margin-left:4px}
+.prod .foto{position:relative}
+.prod .pid{position:absolute;left:10px;top:10px;background:var(--pizarra);color:var(--lapiz);font-weight:800;font-size:.85rem;letter-spacing:.06em;padding:4px 10px;border-radius:999px;border:2px solid var(--lapiz)}
+.prod .idtxt{margin:0 4px 6px;color:var(--lapiz);font-weight:800;font-size:.85rem;letter-spacing:.06em}
+@media (max-width:900px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.prods{grid-template-columns:minmax(0,1fr)}}
+
+/* boton flotante */
+.wa{position:fixed;right:18px;bottom:18px;z-index:20;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+
+@media (max-width:900px){
+ .quien{grid-template-columns:minmax(0,1fr)}
+ .cats,.pasos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .porque{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+ body{font-size:16px}
+ section{padding:52px 0}
+ .top nav{display:none}
+ .cats,.pasos{grid-template-columns:minmax(0,1fr)}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .contacto{padding:26px}
+ .wa span{display:none}
+ .wa{width:60px;height:60px;padding:0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="index.html"><img src="img/manzana.svg" alt="">Teacher<span>Maker</span></a>
+  <nav aria-label="Secciones">
+   <a href="index.html#quien">Quién soy</a>
+   <a href="index.html#que-hago">Qué hago</a>
+   <a href="catalogo.html" aria-current="page" style="color:var(--lapiz)">Catálogo</a>
+   <a href="index.html#trabajos">Trabajos</a>
+   <a href="index.html#pedir">Cómo pedir</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<main>
+<section class="oscuro" id="catalogo" style="min-height:80vh">
+ <div class="wrap">
+  <div class="kicker">Catálogo disponible con anticipación</div>
+  <h2>Para pedir con tiempo</h2>
+  <p class="sub">Piezas que imprimo por encargo. Elegí la que te guste, escribime y te paso precio, colores y plazo.</p>
+  <h3 class="catit" id="pesebres-y-decoracion">Pesebres y decoración</h3>
+  <div class="prods">
+   <article class="prod" id="sagrada-familia-belen-minimalista" data-id="TM-P01" data-nombre="Sagrada Familia minimalista"><div class="foto"><span class="pid">TM-P01</span><img src="img/catalogo/sagrada-familia-belen-minimalista.jpg" alt="Sagrada Familia minimalista" loading="lazy"></div><h4>Sagrada Familia minimalista</h4><p class="idtxt">ID: TM-P01</p><p class="cred">Foto y diseño: Kayo Duarte Cavalcante · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="nacimiento-sin-soportes" data-id="TM-P02" data-nombre="Nacimiento completo"><div class="foto"><span class="pid">TM-P02</span><img src="img/catalogo/nacimiento-sin-soportes.jpg" alt="Nacimiento completo" loading="lazy"></div><h4>Nacimiento completo</h4><p class="idtxt">ID: TM-P02</p><p class="cred">Foto y diseño: MaXiLuPa · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="pesebre-navidad" data-id="TM-P03" data-nombre="Pesebre Navidad"><div class="foto"><span class="pid">TM-P03</span><img src="img/catalogo/pesebre-navidad.jpg" alt="Pesebre Navidad" loading="lazy"></div><h4>Pesebre Navidad</h4><p class="idtxt">ID: TM-P03</p><p class="cred">Foto y diseño: Gusan.de · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="pesebre-noche-de-paz" data-id="TM-P04" data-nombre="Pesebre Noche de Paz"><div class="foto"><span class="pid">TM-P04</span><img src="img/catalogo/pesebre-noche-de-paz.jpg" alt="Pesebre Noche de Paz" loading="lazy"></div><h4>Pesebre Noche de Paz</h4><p class="idtxt">ID: TM-P04</p><p class="cred">Foto y diseño: Markosov · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="arbol-navidad-led" data-id="TM-P05" data-nombre="Árbol de Navidad con luz"><div class="foto"><span class="pid">TM-P05</span><img src="img/catalogo/arbol-navidad-led.jpg" alt="Árbol de Navidad con luz" loading="lazy"></div><h4>Árbol de Navidad con luz</h4><p class="idtxt">ID: TM-P05</p><p class="cred">Foto y diseño: LangHjornArt · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="portavelas-copo-de-nieve" data-id="TM-P06" data-nombre="Portavelas copo de nieve"><div class="foto"><span class="pid">TM-P06</span><img src="img/catalogo/portavelas-copo-de-nieve.jpg" alt="Portavelas copo de nieve" loading="lazy"></div><h4>Portavelas copo de nieve</h4><p class="idtxt">ID: TM-P06</p><p class="cred">Foto y diseño: LangHjornArt · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="mini-papa-noel" data-id="TM-P07" data-nombre="Mini Papá Noel"><div class="foto"><span class="pid">TM-P07</span><img src="img/catalogo/mini-papa-noel.jpg" alt="Mini Papá Noel" loading="lazy"></div><h4>Mini Papá Noel</h4><p class="idtxt">ID: TM-P07</p><p class="cred">Foto y diseño: Nexora · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="mini-muneco-de-nieve" data-id="TM-P08" data-nombre="Muñeco de nieve"><div class="foto"><span class="pid">TM-P08</span><img src="img/catalogo/mini-muneco-de-nieve.jpg" alt="Muñeco de nieve" loading="lazy"></div><h4>Muñeco de nieve</h4><p class="idtxt">ID: TM-P08</p><p class="cred">Foto y diseño: Markosov · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="gnomos-navidenos" data-id="TM-P09" data-nombre="Posavasos de gnomos"><div class="foto"><span class="pid">TM-P09</span><img src="img/catalogo/gnomos-navidenos.jpg" alt="Posavasos de gnomos" loading="lazy"></div><h4>Posavasos de gnomos</h4><p class="idtxt">ID: TM-P09</p><p class="cred">Foto y diseño: Kameleon Forge · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="reno-minimalista" data-id="TM-P10" data-nombre="Renos navideños"><div class="foto"><span class="pid">TM-P10</span><img src="img/catalogo/reno-minimalista.jpg" alt="Renos navideños" loading="lazy"></div><h4>Renos navideños</h4><p class="idtxt">ID: TM-P10</p><p class="cred">Foto y diseño: KP-3D · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+  </div>
+  <h3 class="catit" id="adornos-para-personalizar">Adornos para personalizar</h3>
+  <div class="prods">
+   <article class="prod" id="adornos-para-pintar" data-id="TM-A01" data-nombre="Adornos para pintar"><div class="foto"><span class="pid">TM-A01</span><img src="img/catalogo/adornos-para-pintar.jpg" alt="Adornos para pintar" loading="lazy"></div><h4>Adornos para pintar</h4><p class="idtxt">ID: TM-A01</p><p class="cred">Foto y diseño: 3D-DesigNic · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="bolas-para-el-arbol" data-id="TM-A02" data-nombre="Bolas para el árbol"><div class="foto"><span class="pid">TM-A02</span><img src="img/catalogo/bolas-para-el-arbol.jpg" alt="Bolas para el árbol" loading="lazy"></div><h4>Bolas para el árbol</h4><p class="idtxt">ID: TM-A02</p><p class="cred">Foto y diseño: LangHjornArt · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="posavasos-copo-de-nieve" data-id="TM-A03" data-nombre="Posavasos copo de nieve"><div class="foto"><span class="pid">TM-A03</span><img src="img/catalogo/posavasos-copo-de-nieve.jpg" alt="Posavasos copo de nieve" loading="lazy"></div><h4>Posavasos copo de nieve</h4><p class="idtxt">ID: TM-A03</p><p class="cred">Foto y diseño: Kameleon Forge · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="estrella-antiestres" data-id="TM-A04" data-nombre="Estrellas"><div class="foto"><span class="pid">TM-A04</span><img src="img/catalogo/estrella-antiestres.jpg" alt="Estrellas" loading="lazy"></div><h4>Estrellas</h4><p class="idtxt">ID: TM-A04</p><p class="cred">Foto y diseño: BeninManc · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+  </div>
+  <h3 class="catit" id="juguetes-para-regalar">Juguetes para regalar</h3>
+  <div class="prods">
+   <article class="prod" id="vibora-tierna" data-id="TM-J01" data-nombre="Víbora arcoíris articulada"><div class="foto"><span class="pid">TM-J01</span><img src="img/catalogo/vibora-tierna.jpg" alt="Víbora arcoíris articulada" loading="lazy"></div><h4>Víbora arcoíris articulada</h4><p class="idtxt">ID: TM-J01</p><p class="cred">Foto y diseño: Amanda Roos · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="lagarto-tierno" data-id="TM-J02" data-nombre="Lagartos articulados"><div class="foto"><span class="pid">TM-J02</span><img src="img/catalogo/lagarto-tierno.jpg" alt="Lagartos articulados" loading="lazy"></div><h4>Lagartos articulados</h4><p class="idtxt">ID: TM-J02</p><p class="cred">Foto y diseño: Amanda Roos · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="ajolote-tierno" data-id="TM-J03" data-nombre="Ajolotes articulados"><div class="foto"><span class="pid">TM-J03</span><img src="img/catalogo/ajolote-tierno.jpg" alt="Ajolotes articulados" loading="lazy"></div><h4>Ajolotes articulados</h4><p class="idtxt">ID: TM-J03</p><p class="cred">Foto y diseño: Amanda Roos · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="pulpo-articulado" data-id="TM-J04" data-nombre="Pulpo articulado"><div class="foto"><span class="pid">TM-J04</span><img src="img/catalogo/pulpo-articulado.jpg" alt="Pulpo articulado" loading="lazy"></div><h4>Pulpo articulado</h4><p class="idtxt">ID: TM-J04</p><p class="cred">Foto y diseño: Timmy_1293 · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="dragon-articulado-de-puas" data-id="TM-J05" data-nombre="Dragón articulado"><div class="foto"><span class="pid">TM-J05</span><img src="img/catalogo/dragon-articulado-de-puas.jpg" alt="Dragón articulado" loading="lazy"></div><h4>Dragón articulado</h4><p class="idtxt">ID: TM-J05</p><p class="cred">Foto y diseño: CLUCKWORKS 3D · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="renos-flexi" data-id="TM-J06" data-nombre="Renos flexi"><div class="foto"><span class="pid">TM-J06</span><img src="img/catalogo/renos-flexi.jpg" alt="Renos flexi" loading="lazy"></div><h4>Renos flexi</h4><p class="idtxt">ID: TM-J06</p><p class="cred">Foto y diseño: Tinker Together · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="saco-sorpresa-papa-noel" data-id="TM-J07" data-nombre="Saco sorpresa de Papá Noel"><div class="foto"><span class="pid">TM-J07</span><img src="img/catalogo/saco-sorpresa-papa-noel.jpg" alt="Saco sorpresa de Papá Noel" loading="lazy"></div><h4>Saco sorpresa de Papá Noel</h4><p class="idtxt">ID: TM-J07</p><p class="cred">Foto y diseño: SlowPrints · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+   <article class="prod" id="caja-regalo-laberinto" data-id="TM-J08" data-nombre="Caja de regalo laberinto"><div class="foto"><span class="pid">TM-J08</span><img src="img/catalogo/caja-regalo-laberinto.jpg" alt="Caja de regalo laberinto" loading="lazy"></div><h4>Caja de regalo laberinto</h4><p class="idtxt">ID: TM-J08</p><p class="cred">Foto y diseño: Elsborg Design · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>TeacherMaker · Impresión 3D · La Matanza, alrededores y CABA · <a href="https://www.instagram.com/teachermaker3d/" target="_blank" rel="noopener">@teachermaker3d</a></footer>
+
+<a class="btn wa" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp">
+ <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+ <span>WhatsApp</span>
+</a>
+<script>
+/* Número de WhatsApp de TeacherMaker: código de país + área + número, sin "+", espacios ni el 15. Ej.: 5491112345678 */
+const WA_NUMERO = "5491165122823";
+document.querySelectorAll('.prod .pedir').forEach(function(a){
+  var p = a.closest('.prod');
+  var texto = 'Hola TeacherMaker! Me interesa: ' + p.dataset.nombre + ' (ID ' + p.dataset.id + '). ¿Me pasás precio y plazo?';
+  if (/^\d{8,15}$/.test(WA_NUMERO)) a.href = 'https://wa.me/' + WA_NUMERO + '?text=' + encodeURIComponent(texto);
+});
+</script>
+</body>
+</html>
