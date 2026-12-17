@@ -270,14 +270,8 @@ document.querySelectorAll('.prod .pedir').forEach(function(a){
   document.addEventListener('click', function(ev){
     var a = ev.target.closest && ev.target.closest('a[href*="wa.me"]');
     if (!a) return;
-    var key = 'consulta';
     var p = a.closest('.prod');
-    if (p && p.dataset.id) key = p.dataset.id;
-    else {
-      var art = a.closest('article');
-      var id = art && art.querySelector('.tm-id');
-      if (id && /^TM-[A-Z]\d{2}$/.test(id.textContent.trim())) key = id.textContent.trim();
-    }
+    var key = p && p.dataset.id ? p.dataset.id : 'consulta';
     try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + encodeURIComponent(key), { mode: 'no-cors', keepalive: true }); } catch (e) {}
   });
 })();
