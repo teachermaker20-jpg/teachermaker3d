@@ -142,7 +142,113 @@ footer a{color:var(--lapiz)}
 </header>
 
 <main>
-<main>
+<style>
+.tm-top{padding:56px 0}
+.tm-top .tm-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.tm-top article{background:#fff;border-radius:18px;padding:10px 10px 18px;display:flex;flex-direction:column;scroll-margin-top:80px}
+.tm-top article img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.tm-top .tm-id{font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--manzana,#D7362C);margin:12px 4px 0}
+.tm-top h4{font-family:Fredoka,system-ui,sans-serif;font-size:1.25rem;line-height:1.15;margin:4px 4px 6px;color:var(--pizarra,#1F3B33)}
+.tm-top p{margin:0 4px;color:var(--texto2,#3B524A);font-size:.95rem;flex:1}
+.tm-top .tm-precio{font-family:Fredoka,system-ui,sans-serif;font-weight:700;color:var(--pizarra,#1F3B33);margin:12px 4px 10px}
+.tm-top .tm-pedir{display:inline-flex;justify-content:center;align-items:center;min-height:44px;border-radius:999px;background:var(--manzana,#D7362C);color:#fff;font-weight:800;text-decoration:none;margin:0 4px}
+@media (max-width:900px){.tm-top .tm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<section class="tm-top" id="lo-mas-pedido">
+ <div class="wrap">
+  <div class="kicker">Todo el año</div>
+  <h2>Lo más pedido</h2>
+  <p>Piezas que hago seguido, en el color que elijas y muchas con tu nombre.</p>
+  <div class="tm-grid">
+
+   <!-- Springtrap: modelo de Carlos (ccordero44) en MakerWorld. Nahuel tiene el permiso del diseñador para vender las impresiones (lo confirmó el 16/12/2026). -->
+   <article id="springtrap-articulado">
+    <img src="img/springtrap-articulado.jpg" alt="Figura articulada de Springtrap impresa en 3D" loading="lazy" style="object-fit:contain;background:#EFE8DA">
+    <div class="tm-id">TM-F01</div>
+    <h4>Springtrap articulado</h4>
+    <p>Figura articulada de Five Nights at Freddy's, con brazos y piernas que se mueven. Pedila en el color que quieras.</p>
+    <p style="font-size:.8rem;margin-top:8px">Diseño: Carlos (ccordero44) · MakerWorld. Lo imprime TeacherMaker.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+   <article id="tabla-multiplicar-giratoria">
+    <img src="img/070-tabla-multiplicar.jpg" alt="Tabla de multiplicar giratoria impresa en 3D" loading="lazy">
+    <div class="tm-id">TM-D01</div>
+    <h4>Tabla de multiplicar giratoria</h4>
+    <p>Girás la rueda y aparece el resultado. Para practicar las tablas jugando, en el aula o en casa.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+   <article id="lapices-con-nombre">
+    <img src="img/047-lapices-con-nombre.jpg" alt="Lápices con nombres impresos en 3D" loading="lazy">
+    <div class="tm-id">TM-N01</div>
+    <h4>Lápices con nombre</h4>
+    <p>Con el nombre de cada chico o de cada alumno. Ideales para souvenirs, egresos y el primer día de clases.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+   <article id="cruces-con-nombre">
+    <img src="img/721-cruces-con-nombre.jpg" alt="Cruces con nombres personalizados" loading="lazy">
+    <div class="tm-id">TM-R01</div>
+    <h4>Cruces con nombre</h4>
+    <p>Un recuerdo personalizado para bautismos, comuniones y confirmaciones. Hago por cantidad.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+   <article id="llaveros-cruz">
+    <img src="img/692-llaveros-cruz.jpg" alt="Llaveros con forma de cruz" loading="lazy">
+    <div class="tm-id">TM-R02</div>
+    <h4>Llaveros cruz</h4>
+    <p>Livianos y resistentes, para regalar o para sumar a tu tienda. Se pueden pedir por mayor.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+   <article id="virgen-de-lujan">
+    <img src="img/238-virgen-de-lujan.jpg" alt="Virgen de Luján impresa en 3D" loading="lazy">
+    <div class="tm-id">TM-R03</div>
+    <h4>Virgen de Luján</h4>
+    <p>Para el hogar, el auto o como recuerdo. Pedila en el tamaño y el color que quieras.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+   <article id="llaveros-de-animalitos">
+    <img src="img/164-llaveros-corgi.jpg" alt="Llaveros de perritos corgi" loading="lazy">
+    <div class="tm-id">TM-L01</div>
+    <h4>Llaveros de animalitos</h4>
+    <p>Corgi, carpincho, salchicha, pulpo y ositos. Elegí el tuyo, el color y, si querés, le sumo un nombre.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+   <article id="organizador-de-joyas">
+    <img src="img/209-organizador-joyas.jpg" alt="Organizador de joyas impreso en 3D" loading="lazy">
+    <div class="tm-id">TM-H01</div>
+    <h4>Organizador de joyas</h4>
+    <p>Aros, anillos y cadenitas siempre a mano y en orden. Un regalo lindo y útil.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+   <article id="sellos-para-emprendimientos">
+    <img src="img/manzana.svg" alt="Sello con tu logo (foto próximamente)" loading="lazy" style="background:var(--pizarra,#1F3B33);padding:18%">
+    <div class="tm-id">TM-N02</div>
+    <h4>Sellos con tu logo</h4>
+    <p>Para galletitas, arcilla, jabones o tu packaging. Mandame el logo y lo armo con su mango, listo para usar.</p>
+    <div class="tm-precio">Consultá el precio</div>
+    <a class="tm-pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+   </article>
+
+  </div>
+ </div>
+</section>
+
 <section class="oscuro" id="catalogo" style="min-height:80vh">
  <div class="wrap">
   <div class="kicker">Catálogo disponible con anticipación</div>
@@ -178,6 +284,44 @@ footer a{color:var(--lapiz)}
    <article class="prod" id="renos-flexi" data-id="TM-J06" data-nombre="Renos flexi"><div class="foto"><span class="pid">TM-J06</span><img src="img/catalogo/renos-flexi.jpg" alt="Renos flexi" loading="lazy"></div><h4>Renos flexi</h4><p class="idtxt">ID: TM-J06</p><p class="cred">Foto y diseño: Tinker Together · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
    <article class="prod" id="saco-sorpresa-papa-noel" data-id="TM-J07" data-nombre="Saco sorpresa de Papá Noel"><div class="foto"><span class="pid">TM-J07</span><img src="img/catalogo/saco-sorpresa-papa-noel.jpg" alt="Saco sorpresa de Papá Noel" loading="lazy"></div><h4>Saco sorpresa de Papá Noel</h4><p class="idtxt">ID: TM-J07</p><p class="cred">Foto y diseño: SlowPrints · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
    <article class="prod" id="caja-regalo-laberinto" data-id="TM-J08" data-nombre="Caja de regalo laberinto"><div class="foto"><span class="pid">TM-J08</span><img src="img/catalogo/caja-regalo-laberinto.jpg" alt="Caja de regalo laberinto" loading="lazy"></div><h4>Caja de regalo laberinto</h4><p class="idtxt">ID: TM-J08</p><p class="cred">Foto y diseño: Elsborg Design · MakerWorld. Lo imprime TeacherMaker.</p><a class="btn chico pedir" href="https://wa.me/message/LDDQEG45ZVCGD1" target="_blank" rel="noopener">Pedir por WhatsApp</a></article>
+  </div>
+ </div>
+</section>
+<style>
+.tm-envios{padding:56px 0}
+.tm-envios .tm-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.tm-envios .tm-caja{background:#fff;border-radius:18px;padding:24px}
+.tm-envios h3{font-family:Fredoka,system-ui,sans-serif;font-size:1.3rem;margin:0 0 12px;color:var(--pizarra,#1F3B33)}
+.tm-envios ul{list-style:none;margin:0;padding:0}
+.tm-envios li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #EFE8DA;color:var(--texto2,#3B524A)}
+.tm-envios li:last-child{border-bottom:0}
+.tm-envios li b{font-family:Fredoka,system-ui,sans-serif;color:var(--pizarra,#1F3B33);white-space:nowrap}
+.tm-envios .tm-nota{margin:14px 0 0;font-size:.92rem;color:var(--texto2,#3B524A)}
+@media (max-width:700px){.tm-envios .tm-cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="tm-envios" id="envios-y-pagos">
+ <div class="wrap">
+  <div class="kicker">Envíos y pagos</div>
+  <h2>Te lo mandamos a todo el país</h2>
+  <div class="tm-cols">
+   <div class="tm-caja">
+    <h3>Envíos</h3>
+    <ul>
+     <li>AMBA (CABA y Gran Buenos Aires) <b>$15.000</b></li>
+     <li>Resto del país <b>$19.000</b></li>
+     <li>Retiro <b>Sin cargo</b></li>
+    </ul>
+    <p class="tm-nota">Envío a domicilio por Andreani o Correo Argentino, con número de seguimiento por WhatsApp. La tarifa vale para paquetes de hasta 1 kg; si tu pedido es más grande, consultanos el envío. El retiro lo coordinamos por WhatsApp.</p>
+   </div>
+   <div class="tm-caja">
+    <h3>Medios de pago</h3>
+    <ul>
+     <li>Transferencia bancaria <b>Alias al confirmar</b></li>
+     <li>Mercado Pago <b>Link de pago</b></li>
+    </ul>
+    <p class="tm-nota">Cuando confirmás el pedido por WhatsApp, te pasamos el alias o el link para pagar.</p>
+   </div>
   </div>
  </div>
 </section>
