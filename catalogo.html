@@ -342,5 +342,25 @@ document.querySelectorAll('.prod .pedir').forEach(function(a){
   if (/^\d{8,15}$/.test(WA_NUMERO)) a.href = 'https://wa.me/' + WA_NUMERO + '?text=' + encodeURIComponent(texto);
 });
 </script>
+<script>
+/* Contador de consultas: cada toque en un botón de WhatsApp suma 1 a un contador (uno por producto, o "consulta" para los botones generales).
+   El widget "Consultas de la web" lee estos contadores. No se manda ningún dato de la persona. */
+(function(){
+  var NS = 'teachermaker3d-pedidos';
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest && ev.target.closest('a[href*="wa.me"]');
+    if (!a) return;
+    var key = 'consulta';
+    var p = a.closest('.prod');
+    if (p && p.dataset.id) key = p.dataset.id;
+    else {
+      var art = a.closest('article');
+      var id = art && art.querySelector('.tm-id');
+      if (id && /^TM-[A-Z]\d{2}$/.test(id.textContent.trim())) key = id.textContent.trim();
+    }
+    try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + encodeURIComponent(key), { mode: 'no-cors', keepalive: true }); } catch (e) {}
+  });
+})();
+</script>
 </body>
 </html>
